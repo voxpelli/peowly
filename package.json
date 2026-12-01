@@ -64,7 +64,7 @@
     "husky": "^9.1.7",
     "installed-check": "^10.0.1",
     "knip": "^6.31.0",
-    "npm-run-all2": "^9.0.3",
+    "npm-run-all2": "^9.1.0",
     "remark-cli": "^12.0.1",
     "ts-ignore-import": "^4.0.1",
     "tstyche": "^6.2.0",
